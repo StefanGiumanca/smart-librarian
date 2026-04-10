@@ -1,3 +1,6 @@
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192214" src="https://github.com/user-attachments/assets/7332dced-c006-441e-af8a-950bc620c9a7" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192153" src="https://github.com/user-attachments/assets/aa970363-af16-484d-9fe2-f4d3f4e34168" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192225" src="https://github.com/user-attachments/assets/09b76289-52d4-4c8d-af8a-01b45d4d3441" />
 # Smart Librarian
 
 Smart Librarian is an AI-powered book recommendation app built with OpenAI, ChromaDB, and Streamlit.
@@ -55,3 +58,11 @@ Module3/SmartLibrarian/
 - OpenAI API
 - ChromaDB
 - python-dotenv
+
+## Screenshots
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192153" src="https://github.com/user-attachments/assets/4cebcb99-8680-4fd5-8ca9-46fe0f21512f" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192225" src="https://github.com/user-attachments/assets/242b0f17-6c30-4f7b-bf3f-dd34a8a4de36" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-04-08 192214" src="https://github.com/user-attachments/assets/977366cb-1887-4355-bd4e-bdfb6569a3a4" />
